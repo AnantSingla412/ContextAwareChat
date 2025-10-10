@@ -1,0 +1,4 @@
+langchain
+ragas
+faiss-cpu
+tiktoken
